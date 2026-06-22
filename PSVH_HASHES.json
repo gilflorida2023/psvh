@@ -1,0 +1,60 @@
+{
+  "psvh_version": 1,
+  "wheel": 30,
+  "sha256_of": "uncompressed prime list (decimal ASCII, LF, no trailing newline)",
+  "generated_by": "fastsieve --wheel 30 --hash-output",
+  "generated_at": "2026-06-21",
+  "files": [
+    {
+      "file": "primes_1e3.txt.gz",
+      "sha256_uncompressed": "55542ac8f84d3c795ac05ea7dc3e382353c4bdd519d97e178d3f17a7f97fb25f",
+      "count": 168,
+      "size_gz_bytes": 342,
+      "size_uncompressed_bytes": 643
+    },
+    {
+      "file": "primes_1e4.txt.gz",
+      "sha256_uncompressed": "804f74b128ae459284af93c743465e1fa141bc96e67126bad50de8d0633eb86f",
+      "count": 1229,
+      "size_gz_bytes": 2679,
+      "size_uncompressed_bytes": 5948
+    },
+    {
+      "file": "primes_1e5.txt.gz",
+      "sha256_uncompressed": "448c035bf451497edc357e50676a085513b7c37b8cc4e239c0ff385fef31e6d4",
+      "count": 9592,
+      "size_gz_bytes": 22960,
+      "size_uncompressed_bytes": 56126
+    },
+    {
+      "file": "primes_1e6.txt.gz",
+      "sha256_uncompressed": "4883963dd4510a29d6df2ffe4dd11e4e1a910e815c7810b200c77b3357f22a28",
+      "count": 78498,
+      "size_gz_bytes": 189956,
+      "size_uncompressed_bytes": 538468
+    },
+    {
+      "file": "primes_1e7.txt.gz",
+      "sha256_uncompressed": "36d6197802bc3b635b43b31cd6a2583f7cf8f5badff7992f3693c5102beefd14",
+      "count": 664579,
+      "size_gz_bytes": 1624496,
+      "size_uncompressed_bytes": 5227116
+    },
+    {
+      "file": "primes_1e8.txt.gz",
+      "sha256_uncompressed": "fb7e00e2e7eb157e21837f89d0911c01729ebbbd9a18f8608f6e3936b9f953ee",
+      "count": 5761455,
+      "size_gz_bytes": 14378555,
+      "size_uncompressed_bytes": 51099000
+    },
+    {
+      "file": "primes_1e9.txt.gz",
+      "distributed": false,
+      "note": "File exceeds GitHub 100 MB limit; hash published for verification",
+      "sha256_uncompressed": "46265d770b6da343d82dc055088e6abd8dfba09f8a78db1f32bc81cf02deb4dc",
+      "count": 50847534,
+      "size_gz_bytes": 128548030,
+      "size_uncompressed_bytes": 501959790
+    }
+  ]
+}
